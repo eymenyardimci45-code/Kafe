@@ -889,7 +889,7 @@ toast('Joystick: yürü • Ekranı sürükle: etrafa bak • Siparişi tezgâht
 
 // ===== v1.0 eklemeleri =====
 const gd=document.createElement('div');gd.style.cssText='position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 170px);width:44px;height:44px;margin-left:-22px;display:none;pointer-events:none;font-size:34px;text-align:center;line-height:44px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))';gd.textContent='⬆️';document.body.appendChild(gd);
-function guide(){let tg=null;const p=P.position;
+function guide(){gd.style.display='none';return;let tg=null;const p=P.position;
  if(menuOpen||over||!started||s.loc){gd.style.display='none';return}
  if(held.length)tg=held[0].c.g.position;
  else if(night)tg={x:MK[0],z:MK[1]};
